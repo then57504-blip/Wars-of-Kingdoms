@@ -66,8 +66,11 @@
 
     <section id="pantalla-unirse" class="pantalla">
       <h2>Unirse a partida</h2>
-      <p>Aquí escribirás el código de la partida. Se activa cuando conectemos Firebase.</p>
-      <input id="codigo" maxlength="6" placeholder="Código de 6 letras" disabled>
+      <label>Código de partida
+        <input id="codigo" maxlength="6" placeholder="ABCDEF" style="text-transform:uppercase">
+      </label>
+      <p class="aviso" id="aviso-unirse"></p>
+      <button id="btn-unirse" class="btn">Entrar</button>
       <button class="btn sec" data-ir="menu">Volver</button>
     </section>
 
@@ -102,4 +105,4 @@
   </div>
   <script type="module" src="js/main.js"></script>
 </body>
-          </html>
+                                                     </html>
