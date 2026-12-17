@@ -3,15 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1b130c">
+  <meta name="theme-color" content="#050304">
   <title>Wars of Kingdoms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cinzel:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <div id="app">
 
     <section id="pantalla-menu" class="pantalla activa">
-      <div class="escudo">⚔️</div>
+      <svg class="escudo" viewBox="0 0 100 100" aria-hidden="true">
+        <g fill="currentColor">
+          <polygon points="34,36 6,8 40,26"/>
+          <polygon points="44,30 26,2 50,24"/>
+          <polygon points="38,40 58,28 74,36 54,46"/>
+          <polygon points="58,40 96,46 62,52"/>
+          <polygon points="60,56 90,60 56,64"/>
+          <polygon points="68,52 72,62 75,52"/>
+          <polygon points="79,53 83,61 85,54"/>
+          <polygon points="46,50 62,58 48,64"/>
+          <polygon points="34,46 8,52 36,56"/>
+          <polygon points="36,60 12,76 44,64"/>
+          <polygon points="46,68 26,94 54,72"/>
+          <polygon points="56,72 48,98 64,74"/>
+        </g>
+        <polygon points="60,38 69,40 60,43" fill="#ffb347"/>
+      </svg>
       <h1>Wars of Kingdoms</h1>
       <p class="sub">Guerra · Diplomacia · Traición · Rebelión</p>
       <button class="btn" data-ir="crear">Crear reino</button>
@@ -27,15 +46,15 @@
       <label>Nivel de gobierno</label>
       <div id="niveles" class="tarjetas">
         <button class="tarjeta" data-nivel="senor">
-          <b>🏰 Señor de provincia</b>
+          <b>Señor de provincia</b>
           <span>1 provincia. Ágil y difícil de detectar.</span>
         </button>
         <button class="tarjeta" data-nivel="rey">
-          <b>👑 Rey</b>
+          <b>Rey</b>
           <span>4 a 6 provincias. Más recursos y vasallos.</span>
         </button>
         <button class="tarjeta" data-nivel="dinastia">
-          <b>📜 Dinastía</b>
+          <b>Dinastía</b>
           <span>Reino con herencia y matrimonios. Más intriga.</span>
         </button>
       </div>
@@ -70,10 +89,10 @@
         <span id="hud-turno">Turno 1</span>
       </header>
       <div class="recursos">
-        <span>💰 <b id="r-oro">0</b></span>
-        <span>🌾 <b id="r-comida">0</b></span>
-        <span>🪵 <b id="r-madera">0</b></span>
-        <span>⛏️ <b id="r-hierro">0</b></span>
+        <span><i>Oro</i><b id="r-oro">0</b></span>
+        <span><i>Comida</i><b id="r-comida">0</b></span>
+        <span><i>Madera</i><b id="r-madera">0</b></span>
+        <span><i>Hierro</i><b id="r-hierro">0</b></span>
       </div>
       <div id="mapa" class="mapa">El mapa aparecerá aquí (paso 3).</div>
       <p id="aviso" class="aviso"></p>
@@ -83,4 +102,4 @@
   </div>
   <script type="module" src="js/main.js"></script>
 </body>
-</html>
+          </html>
